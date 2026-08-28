@@ -94,8 +94,4 @@ ai-reporting-assistant/
 - Add more skills (e.g. `/forecast`, `/compare-week`) to the same bot
 - Swap OpenAI for a locally hosted model for full data privacy
 
-## Background
 
-Built while preparing for Accenture's Agentic & Intelligent Automation
-Bootcamp, as a hands-on exercise in agent skill design, workflow
-automation, and AI-to-chat-interface integration.
